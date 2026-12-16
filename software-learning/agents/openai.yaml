@@ -1,0 +1,4 @@
+interface:
+  display_name: "Software Learning"
+  short_description: "先看懂软件与真实界面，再用 AI 控制软件、复现专业案例并排错"
+  default_prompt: "用 $software-learning 带我从零学 OriginPro，先讲对象关系与文件格式，再对照实际界面练习。"
